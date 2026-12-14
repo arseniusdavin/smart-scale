@@ -27,6 +27,10 @@ Without WiFi it still works as a normal scale.
 
 This is a student project, not a medical device.
 
+## About the commit history
+
+The first commit is from my original repository in 2023, with its original date. I replaced the passwords and keys in it.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
