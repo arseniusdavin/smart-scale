@@ -27,6 +27,10 @@ Without WiFi it still works as a normal scale.
 
 This is a student project, not a medical device.
 
+## Status
+
+I cleaned up the code for this repo. This version compiles, but it has not been tested on the real hardware since then.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
