@@ -1,6 +1,6 @@
 # Smart Scale
 
-An ESP32 bathroom scale that measures weight, heart rate and blood oxygen, shows them on a small screen and sends them to Firebase for a companion app. I made it with my partner, Nicholas, for our Bachelor's thesis at BINUS University. The app is not included.
+An ESP32 bathroom scale that measures weight, heart rate and blood oxygen, shows them on a small screen and sends them to Firebase for a companion app. I made it with my partner, Nicholas, for our Bachelor's thesis at BINUS University in 2022. The app is not included.
 
 ## How it works
 
